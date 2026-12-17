@@ -8,7 +8,7 @@ This was my first browser experiment with webcam controls. Its pinch-to-draw int
 - Air Drawer starts a stroke when the thumb and index finger meet.
 - Hand Connect draws lines between tracked hands.
 
-The Particle Text and X-Ray Vision cards are placeholders in this early build. The [PRISM collection](https://github.com/mosami10/Playlab/tree/main/prism) includes a working Particle Text mode.
+The Particle Text and X-Ray Vision cards are placeholders in this early build. Use [Scatter](https://mosami10.github.io/Playlab/#scatter) for the current interactive text effect.
 
 ## Run this version
 
